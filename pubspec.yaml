@@ -1,0 +1,48 @@
+name: sipadi_polmed
+description: SIPADI Polmed - E-Learning Politeknik Negeri Medan
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # File Upload (cukup sekali)
+  file_picker: ^8.0.0
+  firebase_storage: 12.0.0
+
+  # Icons
+  cupertino_icons: ^1.0.8
+  
+  # Bottom Navigation
+  curved_navigation_bar: ^1.0.6
+  
+  # Localizations
+  flutter_localizations:
+    sdk: flutter
+    
+  # Firebase
+  firebase_core: ^3.12.0
+  firebase_auth: ^5.5.0
+  cloud_firestore: ^5.6.0
+  
+  # UI & State Management
+  provider: ^6.1.2
+  intl: ^0.20.2
+  
+  # Image Picker
+  image_picker: ^1.2.2
+  url_launcher: 6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true  
+  assets:
+    - assets/images/logo-polmed.png

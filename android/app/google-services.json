@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "77218060417",
+    "project_id": "sipadi-polmed",
+    "storage_bucket": "sipadi-polmed.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:77218060417:android:06de0b1a5e976aaa781580",
+        "android_client_info": {
+          "package_name": "com.example.sipadi_polmed"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkrM4EpIx7rE7qwkx0W_5P0F2J71pee94"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
